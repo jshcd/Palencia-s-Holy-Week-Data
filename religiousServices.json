@@ -1629,6 +1629,14 @@
         "president": "Rvdo. Padre D. Pablo Fernández"
     },
     {
+        "date": "2026-12-19T20:00:00+01:00",
+        "startTime": "20:00",
+        "category": "mass",
+        "place": 3,
+        "organizers": [2],
+        "description": "Misa de Felicitación Navideña. En el transcruso de la Eucaristía tendrá lugar la Ceremonia de Jura de Cargos de la nueva junta de gobierno. Una vez finalizada se procederá al Descubrimiento de la placa en Honor a D. Antonio Manrique Conde, Alcalde de Honor de esta Cofradía."
+    },
+    {
         "date": "2026-12-27T11:30:00+01:00",
         "startTime": "11:30",
         "category": "veneration",

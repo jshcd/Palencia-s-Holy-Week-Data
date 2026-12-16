@@ -265,5 +265,18 @@
         ],
         "place": 7,
         "organizers": null
+    },
+    {
+        "startTime": "2026-12-19T17:30:00.000Z",
+        "description": "Certamen Navideño Solidario. Pasacalles previo. Colabora Cruz Roja. Precio de la Entrada: Alimento o alimentos no perecederos para la Recogida de Alimentos.",
+        "speakers": null,
+        "performers": [
+            "Banda de música municipal de Villamuriel de Cerrato",
+            "Banda de CC. y TT. Santísimo Cristo de la Misericordia (Palencia)",
+			"Banda, Escuela de Música Comarcal del Cerrato (Baltanás)",
+			"Banda de CC. y TT. de N. P. Jesús Nazareno (Palencia)"
+        ],
+        "place": 11,
+        "organizers": [3]
     }
 ]
